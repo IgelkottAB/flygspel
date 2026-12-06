@@ -1,3 +1,4 @@
+
 # Flygplatssimulatorn – första byggversionen
 
 Det här är den första spelbara grunden för Flygplatssimulatorn.
@@ -5,9 +6,9 @@ Det här är den första spelbara grunden för Flygplatssimulatorn.
 ## Så startar du på Chromebook
 
 1. Skapa ett nytt GitHub-repository.
-2. Ladda upp `index.html`, `style.css`, `game.js` och `README.md` direkt i repositoryts rot.
-3. Öppna repositoryts **Settings → Pages**.
-4. Välj **Deploy from a branch**, välj `main` och `/ (root)`.
+2. Ladda upp index.html, style.css, game.js och README.md direkt i repositoryts rot.
+3. Öppna repositoryts Settings → Pages.
+4. Välj Deploy from a branch, välj main och / (root).
 5. Öppna GitHub Pages-länken när publiceringen är klar.
 
 Spelet behöver internet eftersom Three.js laddas från jsDelivr.
@@ -32,7 +33,11 @@ Spelet behöver internet eftersom Three.js laddas från jsDelivr.
 
 ## Viktigt om multiplayer
 
-Multiplayer är ett beslutat huvudsystem, men det är **inte aktivt i den här första byggversionen**. GitHub Pages kan publicera spelets filer men kan inte själv köra en spelserver. Riktig synkronisering, offentliga/privata servrar, inbjudningskoder, röstchatt och gemensamma byggändringar kräver en separat nätverkstjänst/server. Inga falska inbjudningskoder visas som om de fungerade.
+Multiplayer är ett beslutat huvudsystem, men det är inte aktivt i den här första byggversionen.
+
+GitHub Pages kan publicera spelets filer men kan inte själv köra en spelserver.
+
+Riktig synkronisering, offentliga/privata servrar, inbjudningskoder, röstchatt och gemensamma byggändringar kräver en separat nätverkstjänst/server.
 
 ## Nästa byggsteg
 
