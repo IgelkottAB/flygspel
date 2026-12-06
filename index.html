@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="sv">
 <head>
@@ -22,27 +23,40 @@
       <form id="create-world-form">
         <label for="world-name">Namn på ny värld</label>
         <div class="create-row">
-          <input id="world-name" maxlength="32" placeholder="Exempelvis Min flygplats" required>
+          <input id="world-name" maxlength="32"
+            placeholder="Exempelvis Min flygplats" required>
           <button type="submit">Skapa värld</button>
         </div>
       </form>
       <h2>Mina världar</h2>
       <div id="world-list" class="world-list"></div>
-      <p class="small muted">Världarna sparas lokalt i den här webbläsaren på den här datorn.</p>
+      <p class="small muted">
+        Världarna sparas lokalt i den här webbläsaren på den här datorn.
+      </p>
     </div>
   </div>
 
   <div id="game-ui" class="hidden">
     <div class="topbar">
-      <div><strong>FLYGPLATSSIMULATORN</strong><span id="current-world">Värld</span></div>
+      <div>
+        <strong>FLYGPLATSSIMULATORN</strong>
+        <span id="current-world">Värld</span>
+      </div>
       <div class="top-actions">
         <button id="save-button" class="secondary">Spara</button>
         <button id="worlds-button" class="secondary">Världar</button>
       </div>
     </div>
-    <div id="hint" class="hint">Klicka på <b>Starta</b> för att börja spela.</div>
+
+    <div id="hint" class="hint">
+      Klicka på <b>Starta</b> för att börja spela.
+    </div>
+
     <div id="crosshair">+</div>
-    <div id="interaction" class="interaction hidden">Tryck E för att använda</div>
+    <div id="interaction" class="interaction hidden">
+      Tryck E för att använda
+    </div>
+
     <div id="start-screen" class="center-screen">
       <div class="panel compact">
         <h2 id="start-world-name">Välkommen</h2>
@@ -50,27 +64,39 @@
         <button id="start-button">Starta</button>
       </div>
     </div>
+
     <div id="computer-panel" class="overlay hidden">
       <div class="panel computer">
         <button id="close-computer" class="close">Stäng ✕</button>
         <div class="eyebrow">CHEFSKONTORET</div>
         <h2>Kontorsdator</h2>
         <p>Här kommer världshantering och multiplayer att finnas.</p>
+
         <div class="computer-card">
           <b>Inbjudningskod</b>
           <div class="code-placeholder">MULTIPLAYER KOMMER</div>
-          <p class="small muted">En riktig kod kräver att spelets nätverkstjänst är ansluten.</p>
+          <p class="small muted">
+            En riktig kod kräver att spelets nätverkstjänst är ansluten.
+          </p>
         </div>
+
         <div class="computer-card">
           <b>Värld</b>
           <p id="computer-world-name">–</p>
         </div>
       </div>
     </div>
-    <div class="bottom-help">WASD: gå · Mus: titta · Shift: spring · Mellanslag: hoppa · E: använd</div>
+
+    <div class="bottom-help">
+      WASD: gå · Mus: titta · Shift: spring ·
+      Mellanslag: hoppa · E: använd
+    </div>
   </div>
 
-  <div id="loading" class="loading">Laddar Flygplatssimulatorn…</div>
+  <div id="loading" class="loading">
+    Laddar Flygplatssimulatorn…
+  </div>
+
   <script type="module" src="game.js"></script>
 </body>
 </html>
